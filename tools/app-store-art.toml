@@ -161,7 +161,7 @@ layout = "duo-cover"
 # Custom product pages: the copy (promotional text, keywords) is in docs/app-listing.md, §10
 [cpp]
 layout = "header"
-sizes = ["header-5244x2950", "header-3840x1646"]
+sizes = ["header-5244x2950", "header-3840x1646", "search-3840x2560"]
 devices = [
   { folder = "iphone-6.3", raw = "", size = "6.3", layout = "iphone" },
   { folder = "ipad-13", raw = "ipad", size = "ipad-13", layout = "ipad" },
