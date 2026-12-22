@@ -46,10 +46,10 @@ Check in ASC: it isn't in the repo or on the public page. Paste it here.
 
 ### Keywords (100)
 
-Check in ASC: keywords aren't public. Paste them here.
+Read from ASC on 2026-12-22.
 
 ```text
-
+multiplication,subtraction,division,arithmetic,flashcards,mental math,homeschool,school,practice
 ```
 
 ### Description (4000)
@@ -175,42 +175,42 @@ parent; the default page keeps the broad pitch (§2). Artwork comes from `tools/
 | Field | File or limit |
 | --- | --- |
 | Header | `header-5244x2950.png` (laid out for iPhone's crop) or `header-3840x1646.png` (Apple's header template safe area) |
-| Search results | Leave empty: search then shows the page's first screenshots, which suits a portrait app better |
+| Search results | `search-3840x2560.png`. On an approved page, pick it with Browse Assets, then Publish |
 | iPhone screenshots | `iphone-6.3/01…04-….png` (1206 × 2622), in order. ASC scales them for the other iPhones |
 | iPad 13" screenshots | `ipad-13/01…04-….png` (2064 × 2752), in order |
 | iPhone Duo screenshots | `duo/01…04-….png` (2853 × 2007, unfolded) and `duo-cover/01…04-….png` (1398 × 2034, outer screen), in order |
 | Deep link | Leave blank: the app has no links to a screen |
 | Promotional text | 170 characters at most |
-| Keywords | 100 characters at most, commas, no spaces; give each page its own, not the default page's |
+| Keywords | Tick them in ASC: it only offers the app's own keywords (§2), so a page can't have a word that isn't there. One keyword can be on several pages |
 
 ### Default
 
-- **Header:** [`screenshots/cpp/default/`](../screenshots/cpp/default/) (the chat). Leave its search results empty,
-  as on the custom pages. Its text, keywords and screenshots are the main ones (§2, §6).
+- **Header:** [`screenshots/cpp/default/`](../screenshots/cpp/default/) (the chat), and its search results image.
+  Its text, keywords and screenshots are the main ones (§2, §6).
 
-### Times tables
+### Times Tables
 
 For parents looking for times tables practice, including for the Year 4 multiplication check.
 
-- **Page name:** Times tables
+- **Page name:** Times Tables
 - **Promotional text:** Times tables practice that feels like texting a friend. Buddy asks, your child answers, and every right answer gets a cheer. No ads, no sign-up and nothing to buy.
-- **Keywords:** `times,tables,timestable,multiplication,multiply,mtc,check,year,4,practice,quiz,drill,kids,learn`
+- **Keywords:** all of the app's (§2)
 - **Art:** [`screenshots/cpp/times-tables/`](../screenshots/cpp/times-tables/) (the chat), then the chat, choosing the tables, achievements, the scoreboard
 
-### Daily practice
+### Practice
 
 For parents and home educators who want a few minutes of calm, distraction-free maths each day.
 
-- **Page name:** Daily practice
+- **Page name:** Practice
 - **Promotional text:** Adding, taking away, times tables and dividing in a calm chat with a friendly robot. Pick the numbers and the pace. No ads, no sign-up and nothing to buy.
-- **Keywords:** `maths,math,arithmetic,addition,subtraction,division,homeschool,ks1,ks2,primary,daily,mental,sums`
+- **Keywords:** `multiplication`, `subtraction`, `division`, `arithmetic`, `mental math`, `homeschool`, `practice`
 - **Art:** [`screenshots/cpp/practice/`](../screenshots/cpp/practice/) (settings), then settings, the chat, the scoreboard, achievements
 
-### Beat the clock
+### Challenge
 
 For confident children who want a challenge: speed, streaks and harder numbers.
 
-- **Page name:** Beat the clock
+- **Page name:** Challenge
 - **Promotional text:** Two minutes on the clock: how many can they answer? Chase a personal best, keep the streak going, and work up from Starter to GOAT, with numbers up to 9,999.
-- **Keywords:** `speed,timer,challenge,race,fast,quick,fire,streak,brain,game,mental,maths,best,score,level`
+- **Keywords:** `division`, `arithmetic`, `flashcards`, `mental math`, `homeschool`, `practice`
 - **Art:** [`screenshots/cpp/challenge/`](../screenshots/cpp/challenge/) (the timer), then the timer, the scoreboard, achievements, the levels
