@@ -6,6 +6,8 @@ the lengths. "Check in ASC" marks anything this repo and the public App Store pa
 
 ## 0. Before the next release
 
+202701.6 is open in ASC (Prepare for Submission, no build) with the five iPhone screenshots, the iPhone Duo set and the new keywords already in. The release reuses it. Don't create another version. Once it's live, tick the custom pages' keywords again (§10): they were ticked from the old list.
+
 1. Fill the "check in ASC" gaps below from App Store Connect, so this file matches the live listing.
 2. If the release changes the quiz, update the description (§2) and the screenshots (§6).
 3. Release: push to `main` with `[Release]` in the commit message. The commit message becomes What's New.
@@ -20,15 +22,15 @@ From the public App Store page (apps.apple.com/gb/app/id6747147316, read 2026-11
 | Subtitle (30) | Times Tables & Addition Game (28) |
 | Home screen name | Mltply (`CFBundleDisplayName`) |
 | Bundle ID | TheChelsUK.Mltply |
-| SKU | Check in ASC |
+| SKU | TheChelsUK.Mltply |
 | Primary category | Education |
 | Secondary category | Games › Trivia (the store lists Education, Trivia and Games) |
-| Primary language | Check in ASC (the store lists English) |
-| Content rights | Check in ASC |
+| Primary language | English (U.K.) |
+| Content rights | No: the app doesn't contain, show or access third-party content |
 | Price | Free, with no in-app purchases |
-| Availability | Check in ASC |
+| Availability | All 175 countries and regions |
 | Copyright | © thechelsuk |
-| Support URL | Check in ASC |
+| Support URL | https://thechels.uk |
 | Marketing URL | https://thechels.uk/projects/mltply (the store's "Developer Website" link) |
 | Privacy policy URL | https://thechels.uk/app/privacy |
 | Licence agreement | Apple's standard EULA (linked from the description as Terms of Use) |
@@ -38,18 +40,18 @@ From the public App Store page (apps.apple.com/gb/app/id6747147316, read 2026-11
 
 ### Promotional text (170)
 
-Check in ASC: it isn't in the repo or on the public page. Paste it here.
+It can be changed at any time, without a review.
 
 ```text
-
+Times tables, adding, taking away and dividing, in a friendly chat with Buddy. Pick the numbers and the pace. Free, with no ads, no sign-up and nothing to buy.
 ```
 
 ### Keywords (100)
 
-Read from ASC on 2026-12-22.
+In ASC for 202701.6. The live version (202701.5) still has "mental math"; "math" is already in the name.
 
 ```text
-multiplication,subtraction,division,arithmetic,flashcards,mental math,homeschool,school,practice
+multiplication,subtraction,division,arithmetic,flashcards,mental,maths,homeschool,school,practice
 ```
 
 ### Description (4000)
@@ -82,10 +84,10 @@ Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 
 ### What's New
 
-The live version (202701.3):
+The live version (202701.5):
 
 ```text
-bug fixes and improvements
+Duo support and screenshots
 ```
 
 Later versions: the `[Release]` commit message becomes What's New.
@@ -132,7 +134,7 @@ and turn it to landscape first for `duo`).
 | Product page screenshots, iPhone Duo | `duo/` and `duo-cover/` in [`challenge`](../screenshots/cpp/challenge/), [`practice`](../screenshots/cpp/practice/), [`times-tables`](../screenshots/cpp/times-tables/) | |
 | Product page header | [`screenshots/cpp/default/`](../screenshots/cpp/default/) | §10 |
 
-ASC only needs the largest size of each kind; it scales the rest. There's no 6.3" set: ASC rejected 1206 × 2622.
+ASC needs one size per device and scales it for the rest: 6.3" for iPhone, 13" for iPad.
 
 The order:
 
@@ -183,6 +185,11 @@ parent; the default page keeps the broad pitch (§2). Artwork comes from `tools/
 | Promotional text | 170 characters at most |
 | Keywords | Tick them in ASC: it only offers the app's own keywords (§2), so a page can't have a word that isn't there. One keyword can be on several pages |
 
+iPhone Duo screenshots go in one slot, alternating the two screens: `duo-cover/01`, `duo/01`, `duo-cover/02`,
+`duo/02` and so on.
+
+A new version of a page drops its keyword ticks: tick them again, then submit it for review.
+
 ### Default
 
 - **Header:** [`screenshots/cpp/default/`](../screenshots/cpp/default/) (the chat), and its search results image.
@@ -203,7 +210,8 @@ For parents and home educators who want a few minutes of calm, distraction-free 
 
 - **Page name:** Practice
 - **Promotional text:** Adding, taking away, times tables and dividing in a calm chat with a friendly robot. Pick the numbers and the pace. No ads, no sign-up and nothing to buy.
-- **Keywords:** `multiplication`, `subtraction`, `division`, `arithmetic`, `mental math`, `homeschool`, `practice`
+- **Keywords:** `multiplication`, `subtraction`, `division`, `arithmetic`, `mental math`, `homeschool`, `practice`. Once
+  202701.6 is live, `mental` and `maths` replace `mental math`
 - **Art:** [`screenshots/cpp/practice/`](../screenshots/cpp/practice/) (settings), then settings, the chat, the scoreboard, achievements
 
 ### Challenge
@@ -212,5 +220,6 @@ For confident children who want a challenge: speed, streaks and harder numbers.
 
 - **Page name:** Challenge
 - **Promotional text:** Two minutes on the clock: how many can they answer? Chase a personal best, keep the streak going, and work up from Starter to GOAT, with numbers up to 9,999.
-- **Keywords:** `division`, `arithmetic`, `flashcards`, `mental math`, `homeschool`, `practice`
+- **Keywords:** `division`, `arithmetic`, `flashcards`, `mental math`, `homeschool`, `practice`. Once 202701.6 is live,
+  `mental` and `maths` replace `mental math`
 - **Art:** [`screenshots/cpp/challenge/`](../screenshots/cpp/challenge/) (the timer), then the timer, the scoreboard, achievements, the levels
