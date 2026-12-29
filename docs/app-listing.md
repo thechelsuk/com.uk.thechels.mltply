@@ -6,7 +6,7 @@ the lengths. "Check in ASC" marks anything this repo and the public App Store pa
 
 ## 0. Before the next release
 
-202701.6 is open in ASC (Prepare for Submission, no build) with the five iPhone screenshots, the iPhone Duo set and the new keywords already in. The release reuses it. Don't create another version. Once it's live, tick the custom pages' keywords again (§10): they were ticked from the old list.
+202701.6 is live (2026-12-29), and the custom pages' keywords were ticked from its new list the same day (§10). If a release changes the keywords, tick them again once it's live.
 
 1. Fill the "check in ASC" gaps below from App Store Connect, so this file matches the live listing.
 2. If the release changes the quiz, update the description (§2) and the screenshots (§6).
@@ -48,7 +48,7 @@ Times tables, adding, taking away and dividing, in a friendly chat with Buddy. P
 
 ### Keywords (100)
 
-In ASC for 202701.6. The live version (202701.5) still has "mental math"; "math" is already in the name.
+Live in 202701.6 (2026-12-29). "math" is already in the name.
 
 ```text
 multiplication,subtraction,division,arithmetic,flashcards,mental,maths,homeschool,school,practice
@@ -210,8 +210,8 @@ For parents and home educators who want a few minutes of calm, distraction-free 
 
 - **Page name:** Practice
 - **Promotional text:** Adding, taking away, times tables and dividing in a calm chat with a friendly robot. Pick the numbers and the pace. No ads, no sign-up and nothing to buy.
-- **Keywords:** `multiplication`, `subtraction`, `division`, `arithmetic`, `mental math`, `homeschool`, `practice`. Once
-  202701.6 is live, `mental` and `maths` replace `mental math`
+- **Keywords:** `multiplication`, `subtraction`, `division`, `arithmetic`, `mental`, `maths`, `homeschool`,
+  `practice`
 - **Art:** [`screenshots/cpp/practice/`](../screenshots/cpp/practice/) (settings), then settings, the chat, the scoreboard, achievements
 
 ### Challenge
@@ -220,6 +220,5 @@ For confident children who want a challenge: speed, streaks and harder numbers.
 
 - **Page name:** Challenge
 - **Promotional text:** Two minutes on the clock: how many can they answer? Chase a personal best, keep the streak going, and work up from Starter to GOAT, with numbers up to 9,999.
-- **Keywords:** `division`, `arithmetic`, `flashcards`, `mental math`, `homeschool`, `practice`. Once 202701.6 is live,
-  `mental` and `maths` replace `mental math`
+- **Keywords:** `division`, `arithmetic`, `flashcards`, `mental`, `maths`, `homeschool`, `practice`
 - **Art:** [`screenshots/cpp/challenge/`](../screenshots/cpp/challenge/) (the timer), then the timer, the scoreboard, achievements, the levels
